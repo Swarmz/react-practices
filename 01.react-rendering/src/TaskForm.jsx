@@ -9,9 +9,8 @@ function titleReducer(state, action) {
         title: action.title,
       };
     }
-    default: {
-      throw Error("Unknown action: " + action.type);
-    }
+    default:
+      return state;
   }
 }
 
